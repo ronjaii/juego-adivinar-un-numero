@@ -1,0 +1,129 @@
+/* Reset básico para todos los elementos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* Estilo del cuerpo de la página con gradiente profesional */
+body {
+    /* Gradiente corporativo en tonos azules oscuros */
+    background: linear-gradient(#2C3E50 0%, #1F2937 33.33%, #111827 66.67%, #030712 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Overlay decorativo con imagen de código */
+body::before {
+    background-image: url("img/code.png");
+    background-repeat: no-repeat;
+    background-position: right;
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.2; /* Reducida para mayor legibilidad */
+}
+
+/* Contenedor principal del juego */
+.container {
+    width: 1200px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 24px;
+    /* Borde y sombra sutiles para profundidad */
+    border: 1px solid #4B5563;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    background-image: url("img/Ruido.png");
+    background-size: 100% 100%;
+    position: relative;
+}
+
+/* Contenedor del contenido principal */
+.container__contenido {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+}
+
+/* Sección de información y controles */
+.container__informaciones {
+    flex: 1;
+    padding: 3rem;
+}
+
+/* Estilo de los botones */
+.container__boton {
+    border-radius: 16px;
+    /* Color principal más sobrio */
+    background: #3B82F6;
+    padding: 16px 24px;
+    width: 100%;
+    font-size: 24px;
+    font-weight: 700;
+    border: none;
+    margin-top: 2rem;
+    transition: background-color 0.3s ease; /* Transición suave */
+}
+
+/* Estado deshabilitado del botón */
+.container__boton:disabled {
+    background: #6B7280;
+}
+
+/* Contenedor de texto */
+.container__texto {
+    margin: 16px 0 16px 0;
+}
+
+/* Variante de texto en azul */
+.container__texto-azul {
+    color: #3B82F6;
+}
+
+/* Campo de entrada de usuario */
+.container__input {
+    width: 100%;
+    height: 72px;
+    border-radius: 16px;
+    background-color: #FFF;
+    border: none;
+    /* Color de texto más oscuro para mejor legibilidad */
+    color: #1F2937;
+    padding: 2rem;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Contenedor de botones */
+.container__botones {
+    display: flex;
+    gap: 2em;
+}
+
+/* Estilo del título principal */
+h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 72px;
+    padding-bottom: 3rem;
+}
+
+/* Estilos de texto comunes */
+p,
+button {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Estilo del párrafo de texto */
+.texto__parrafo {
+    font-size: 32px;
+    font-weight: 400;
+}

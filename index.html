@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"> <!-- Cambiado a español para consistencia -->
+
+<head>
+    <!-- Metadatos básicos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Fuentes de Google: Chakra Petch (títulos) e Inter (texto general) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet">
+    
+    <!-- Estilos CSS personalizados -->
+    <link rel="stylesheet" href="style.css">
+    <title>Juego de Números</title>
+</head>
+
+<body>
+    <!-- Contenedor principal del juego -->
+    <div class="container">
+        <div class="container__contenido">
+            <!-- Sección de información y controles del juego -->
+            <div class="container__informaciones">
+                <!-- Área de texto para título y mensajes -->
+                <div class="container__texto">
+                    <h1></h1> <!-- Título dinámico del juego -->
+                    <p class="texto__parrafo"></p> <!-- Mensajes e instrucciones -->
+                </div>
+                
+                <!-- Campo de entrada para las suposiciones del usuario -->
+                <input type="number" 
+                       id="valorUsuario" 
+                       min="1" 
+                       max="10" 
+                       class="container__input"
+                       aria-label="Ingresa un número del 1 al 10">
+                
+                <!-- Botones de control del juego -->
+                <div class="chute container__botones">
+                    <button onclick="verificarIntento();" 
+                            class="container__boton">
+                        Intentar
+                    </button>
+                    <button onclick="reiniciarJuego();" 
+                            class="container__boton" 
+                            id="reiniciar" 
+                            disabled>
+                        Nuevo juego
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Imagen decorativa -->
+            <img src="./img/ia.png" 
+                 alt="Una persona mirando a la izquierda" 
+                 class="container__imagen-persona" />
+        </div>
+    </div>
+
+    <!-- Script principal del juego -->
+    <script src="app.js"></script>
+</body>
+
+</html>
